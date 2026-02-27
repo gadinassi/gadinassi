@@ -1,0 +1,22 @@
+server:
+  port: 8080
+
+vaadin:
+  launch-browser: false
+
+tase:
+  api:
+    # Base URL and paths should be set according to the official TASE API guide.
+    base-url: https://api.tase.co.il
+    token: REPLACE_WITH_TASE_TOKEN
+    index-path: /v1/indices/summary
+    derivatives-path: /v1/derivatives/options
+    index-code: TA35
+
+    # Optional field mapping if API response fields differ from defaults.
+    index-value-field: indexValue
+    strike-field: strike
+    contract-name-field: contractName
+    option-type-field: optionType
+    expiration-field: expirationDate
+    symbol-field: symbol
